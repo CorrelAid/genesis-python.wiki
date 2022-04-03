@@ -23,6 +23,6 @@ We use the following tools:
 - [Automate Python workflow using pre-commits: black and flake8](https://ljvmiranda921.github.io/notebook/2018/06/21/precommits-using-black-and-flake8/)
 - [5 Awesome Tools for Python Code Quality](https://www.madelyneriksen.com/blog/awesome-python-code-quality-tools/)
 - [McCabe’s Cyclomatic Complexity with Flow Graph (Example)](https://www.guru99.com/cyclomatic-complexity.html)
-- [PEP-8](PEP 8 – Style Guide for Python Code)
-- [Google Python Style Guide](Google Python Style Guide)
+- [PEP 8 – Style Guide for Python Code](https://pep8.org/)
+- [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)
 - [Type hints cheat sheet (Python 3)¶](https://mypy.readthedocs.io/en/stable/cheat_sheet_py3.html)
