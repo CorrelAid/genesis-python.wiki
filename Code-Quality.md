@@ -2,7 +2,7 @@
 
 We use [Github workflows](https://docs.github.com/en/actions/using-workflows) for our pipeline.
 
-Our pipeline can be found [here](.github/workflows)
+Our pipeline can be found [here](https://github.com/CorrelAid/genesis-python/tree/main/.github/workflows)
 
 We use the following tools:
 - poetry for managing dependencies and publishing the package
