@@ -1,5 +1,5 @@
 # Übersicht
-![image](https://user-images.githubusercontent.com/40323679/161748334-02d10da7-91ee-4525-9ea5-ff4586d9c201.png)
+![image](https://user-images.githubusercontent.com/40323679/161827489-91776832-e643-485f-8d46-64e122d073db.png)
 Resultate/results: Vermutlich individuell definierte Tabellen. Konnte das aber leider nicht erfolgreich nachstellen.
 
 # Details: Cube
