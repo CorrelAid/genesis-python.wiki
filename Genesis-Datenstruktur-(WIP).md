@@ -19,5 +19,3 @@ Zwischensummen."
 * Metadata - Generiert Metadaten
 * Profile - Password ändern und Resultate löschen
 
-# Relevante Endpoints
-
