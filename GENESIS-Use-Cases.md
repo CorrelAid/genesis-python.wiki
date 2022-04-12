@@ -14,12 +14,13 @@
 
  c) Statistiken
   - Suchwort: Öl => alle möglichen Statistiken, die (wahrscheinlich) Öl als haben.
+
 => Über find ist es fast unmöglich die gesuchten Daten zu finden, entweder zu viele Treffer (auch super irrelevante Sachen) oder gar keine Treffer, wenn Formulierung unscharf
 
 => Frage: Kombination von mehren Suchbegriffen möglich? Wie Suchbegriffe kombinieren?
- => Antwort: "Öl Import" liefert relevantere Tabellen
+=> Antwort: "Öl Import" liefert relevantere Tabellen
    - Mehrere Tabellen mit verschiedener Granularität (Fortführung mit Tabelle 51000-0007: Alle Ex-und Importe nach Jahr und Land)
-  => Idee: Falls nicht vorhanden, können wir selber eine fortgeschrittene Suche einführen. Bsp. "Öl+Import" ist gemeinsames subset der beiden Individualergebnisse.
+=> Idee: Falls nicht vorhanden, können wir selber eine fortgeschrittene Suche einführen. Bsp. "Öl+Import" ist gemeinsames subset der beiden Individualergebnisse.
 
 2) /data/table
  - Tabelle 51000-0007: Tabelle zu groß, um abgerufen zu werden
