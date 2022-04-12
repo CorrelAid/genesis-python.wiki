@@ -7,9 +7,11 @@
  - Suchwort: Oel => Alle möglichen (irrelevanten) Ergebnisse
  - Suchwort: Öl=> Alle möglichen (irrelevanten) Ergebnisse
  - Suchwort: Ölimporte => keine Resultate
+
  b) Merkmale
  - Suchwort: Öl => alle möglichen Merkmale, die (wahrscheinlich) Öl als Ausprägung haben, z.B. Abfallarten, Einfuhrpreise
  - Suchwort: Ölimport => keine Resultate
+
  c) Statistiken
   - Suchwort: Öl => alle möglichen Statistiken, die (wahrscheinlich) Öl als haben.
 => Über find ist es fast unmöglich die gesuchten Daten zu finden, entweder zu viele Treffer (auch super irrelevante Sachen) oder gar keine Treffer, wenn Formulierung unscharf
