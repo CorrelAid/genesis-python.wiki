@@ -1,6 +1,5 @@
 # Übersicht
-![image](https://user-images.githubusercontent.com/40323679/161827489-91776832-e643-485f-8d46-64e122d073db.png)
-Resultate/results: Vermutlich individuell definierte Tabellen. Konnte das aber leider nicht erfolgreich nachstellen.
+![image](https://user-images.githubusercontent.com/40323679/163017377-554c4aa9-5254-4a28-abf2-4bf60859fb37.png)
 
 # Details: Cube
 "Das Datenmodell ermöglicht eine zielgerichtete Auswertung
