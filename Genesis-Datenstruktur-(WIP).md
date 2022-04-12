@@ -21,10 +21,10 @@ Zwischensummen."
 ## /find
 ### Verknüfung von Suchbegriffen
 Über die Begriffsrecherche können bis zu fünf Suchbegriffe durch „und“ (d. h. die Treffer enthalten jeden Begriff) bzw. „oder“ (d. h. die Treffer enthalten mindestens einen der Begriffe) miteinander verknüpft werden. 
-_Beispiele:_
-Öl UND Export
-Öl ODER Export
-(Öl UND Export) ODER Studienanfänger
+_Beispiele:_  
+Öl UND Export  
+Öl ODER Export  
+(Öl UND Export) ODER Studienanfänger  
 
 ### Resultate
 Das Rechercheergebnis wird in objektspezifischen Trefferlisten (Statistiken, Merkmale, Tabellen, Zeitreihen, Daten) angezeigt. Die Suche nach einem einzelnen Begriff kann auch direkt über das Suchfeld im linken Menü vorgenommen werden.
