@@ -1,6 +1,7 @@
 ## Szenario: Finde Ölimport pro Land von 2015-2021 (only API)
 
 1) /find
+
  a) Tabellen
  - Suchwort: Öl* => keine Resultate, Stern funktioniert nicht
  - Suchwort: Oel => Alle möglichen (irrelevanten) Ergebnisse
