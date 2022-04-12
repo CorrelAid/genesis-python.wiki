@@ -62,3 +62,15 @@ Anderes:
 Wenn nach Text gesucht wird, muss "searchcriterion = Inhalt" sein.
 Suchfunktion: Immer "*Öl*" nutzen
 Über Google gefunden: https://www.destatis.de/DE/Themen/Wirtschaft/Aussenhandel/Tabellen/rohoel-jaehrlich.html (bearbeitet) 
+
+## Szenario: Finde Anzahl Bachelorabschlüsse pro Studiengang für 2021
+
+1) /find
+- Suchwort: Bachelor+Abschluss => ca. 20 resultate, aber keine Dimension Studiengang
+- Suchwort: Abschluss+Studiengang => keine Resultate
+
+=> Aus der UI geht hervor, dass es wohl eine Sonderauswertung Bachelorabschluss im Jahr 2018 gab
+
+=> Sonderauswertung über API nicht auffindbar
+
+=> Desweiteren hätte es wieder ein Problem mit dem Wording gegeben, die "Studiengang" nennt sich in Destatis "Fächergruppe"
