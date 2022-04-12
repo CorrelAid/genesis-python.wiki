@@ -26,16 +26,21 @@
 
 2) /data/table
  - Tabelle 51000-0007: Tabelle zu groß, um abgerufen zu werden
+
  Option 1: Als Job starten
    => Empfehlung der API; parameter auftrag = True; klappte nicht
    - Parameter job = true; Resultat = 51000-0007_494780303
    - Endpoint /data/results gibt korrekte Ergebnisse zurück
+
  Option 2: Merkmale einschränken
   - Mit /metadata Merkmale herausfinden, gibt Spalten und Reihen zurück
   - Warenverzeichnis hat den Code: WAM2
   - Herausfinden der Merkmalsausprägungen mit /catalogue/values2variable (Resultat: 95 Ausprägungen, Selection Öl funktioniert nicht)
+
 => Problem: Kein Öl im Warenverzeichnis (WAM2), in der UI kann andere Systematik verwendet werden, die Öl enthält. Warum ist das so? Wie kann man das mit API ändern?
+
 -----
+
 Alternativer Prozess:
 1) /catalogue/statistics
  1.1) /catalogue/statistics
