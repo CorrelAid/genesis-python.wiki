@@ -43,15 +43,18 @@
 
 Alternativer Prozess:
 1) /catalogue/statistics
- 1.1) /catalogue/statistics
+
+1.1) /catalogue/statistics
     - Alle Statistiken sind zuviel, ca 100 Ergebnisse
     - Suchwort: Öl => keine Treffer
     - Suchwort: Export => keine Treffer
     - Suchwort: Außenhandel => Treffer: Code 51000
- 1.2) /catalogue/tables
+
+1.2) /catalogue/tables
     - Suchwort: 51000* => Gibt alles Außenhandelsstatistiken zurück
 2) /catalogue/values (Merkmalsausprägungen)
  - Suchwort: *Öl* => Irrelevante Ergebnisse
+
 => Frage: Können wir die Themenhierarchie aus der UI abbilden? Diese ist gröber (10 Ausprägungen) als statistics (~100) und eignet sich eher für eine hierachische Suche.
 
 Anderes:
