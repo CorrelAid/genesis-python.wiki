@@ -27,6 +27,8 @@ _Beispiele:_
 Öl ODER Export  
 (Öl UND Export) ODER Studienanfänger  
 
+Desweiter sind Wildcards möglich, z.B. "Expor*".  
+
 ### Resultate
 Das Rechercheergebnis wird in objektspezifischen Trefferlisten (Statistiken, Merkmale, Tabellen, Zeitreihen, Daten) angezeigt. Die Suche nach einem einzelnen Begriff kann auch direkt über das Suchfeld im linken Menü vorgenommen werden.
 
