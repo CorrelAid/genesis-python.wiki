@@ -103,7 +103,7 @@ Suchfunktion: Immer "*Öl*" nutzen
    2. Vorgehen mit term=Todesursachenstatistik und category=cubes ergibt richtige Treffer
    2. Vorgehen mit term=23211 (ID der Statistik aus UI) und category=cubes bringt die richtigen Treffer:
    ```json
-"Cubes": [
+   "Cubes": [
         {
             "Code": "23211BJ001",
             "Content": "Todesursachenstatistik, Gestorbene, Deutschland insgesamt, Geschlecht, Altersgruppen (u1-85m, unbekannt), Todesursachen, Jahr",
@@ -148,7 +148,7 @@ Suchfunktion: Immer "*Öl*" nutzen
 3. Metadaten zum Cube abfragen:
    1. Abfrage mittels /metadata/cube und name=23211BJ001 liefert:
    ```json
-"Object": {
+   "Object": {
         "Code": "23211BJ001",
         "Content": "Todesursachenstatistik, Gestorbene, Deutschland insgesamt, Geschlecht, Altersgruppen (u1-85m, unbekannt), Todesursachen, Jahr",
         "State": "undefiniert",
@@ -251,7 +251,7 @@ Suchfunktion: Immer "*Öl*" nutzen
    => Interessant sind hier vor allem `Structure`, was uns die Merkmale verrät (oder Axen), sowie `Contents`, was den Wert/value wiederspiegelt, der letztendlich gemessen wurde. 
 4. Jetzt wollte ich herausbekommen, welche Merkmalsausprägungen das Merkmal TODUR1 (Todesursachen) besitzt. Da dies eine Variable ist, habe ich es über /metadata/variable probiert mit name=TODUR1:
    ```json
- "Object": {
+    "Object": {
         "Code": "TODUR1",
         "Content": "Todesursachen",
         "Type": "sachlich",
@@ -267,11 +267,11 @@ Suchfunktion: Immer "*Öl*" nutzen
    => Die Information ist leider sehr dünn, immerhin erfahren wir, dass es 82 Ausprägungen für das Merkmal gibt, aber nicht ,wie diese heißen. Und jetzt komme ich auch nicht ohne Nachschauen weiter. Für die einzelnen Werte gibt es den Endpunkt /metadata/variable, aber hier muss man den Namen der Variablen kennen und den habe ich nicht, nur den Namen für das Merkmal.  /find könnte helfen, erlaubt aber nur die Suche nach Variablen, NICHT nach Werten (value). Was ich gerne herausbekommen hätte, ist dass die Werte TODESURS01 - TODESURS82 als Code haben.
 5. Letztendlich musste ich mir die Metadaten des cubes über /data/cubefile ziehen mit name=23211BJ001, values=true, additionals=true
    ```txt
-D;TODESURS01;Insgesamt;;;N;N;N;J;Total;;;;
-D;TODESURS02;Bestimmte infektiöse und parasitäre Krankheiten;;;N;N;N;J;Certain infectious and parasitic diseases;;;;
-D;TODESURS03;Tuberkulose einschließlich ihrer Folgezustände;;;N;N;N;J;Tuberculosis, including its sequelae;;;;
-D;TODESURS04;Meningokokkeninfektion;;;N;N;N;J;Meningococcal infection;;;;
-...
+   D;TODESURS01;Insgesamt;;;N;N;N;J;Total;;;;
+   D;TODESURS02;Bestimmte infektiöse und parasitäre Krankheiten;;;N;N;N;J;Certain infectious and parasitic diseases;;;;
+   D;TODESURS03;Tuberkulose einschließlich ihrer Folgezustände;;;N;N;N;J;Tuberculosis, including its sequelae;;;;
+   D;TODESURS04;Meningokokkeninfektion;;;N;N;N;J;Meningococcal infection;;;;
+   ...
    ```
 
 
