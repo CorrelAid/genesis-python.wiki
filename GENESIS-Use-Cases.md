@@ -274,7 +274,8 @@ Suchfunktion: Immer "*Öl*" nutzen
    ...
    ```
 
-Update:
+**Update**:
+
 Habe eben nochmal mit /find als term=TODESURS01 direkt die Variable ausprobiert und da tauchen interessante Dinge auf:
 ```json
 "Cubes": [
