@@ -274,4 +274,68 @@ Suchfunktion: Immer "*Öl*" nutzen
    ...
    ```
 
+Update:
+Habe eben nochmal mit /find als term=TODESURS01 direkt die Variable ausprobiert und da tauchen interessante Dinge auf:
+```json
+"Cubes": [
+        {
+            "Code": "23211BJ001",
+            "Content": "Todesursachenstatistik, Gestorbene, Deutschland insgesamt, Geschlecht, Altersgruppen (u1-85m, unbekannt), Todesursachen, Jahr",
+            "State": "vollständig mit Werten",
+            "Time": "1980-2020",
+            "LatestUpdate": "12.01.2022 15:11:23h",
+            "Information": "false"
+        },
+        {
+            "Code": "23211BJ002",
+            "Content": "Todesursachenstatistik, Gestorbene, Deutschland insgesamt, Geschlecht, Todesursachen, Jahr",
+            "State": "vollständig mit Werten",
+            "Time": "1980-2020",
+            "LatestUpdate": "08.11.2021 13:58:42h",
+            "Information": "false"
+        }
+    ],
+    "Statistics": [
+        {
+            "Code": "23211",
+            "Content": "Todesursachenstatistik",
+            "Cubes": "2",
+            "Information": "true"
+        }
+    ],
+    "Tables": [
+        {
+            "Code": "23211-0001",
+            "Content": "Gestorbene: Deutschland, Jahre, Todesursachen",
+            "Time": ""
+        },
+        {
+            "Code": "23211-0002",
+            "Content": "Gestorbene: Deutschland, Jahre, Todesursachen, Geschlecht",
+            "Time": ""
+        },
+        {
+            "Code": "23211-0003",
+            "Content": "Gestorbene: Deutschland, Jahre, Todesursachen, Altersgruppen",
+            "Time": ""
+        },
+        {
+            "Code": "23211-0004",
+            "Content": "Gestorbene: Deutschland, Jahre, Todesursachen, Geschlecht,\nAltersgruppen",
+            "Time": ""
+        }
+    ],
+    "Timeseries": null,
+    "Variables": [
+        {
+            "Code": "TODUR1",
+            "Content": "Todesursachen",
+            "Type": "sachlich",
+            "Values": "82",
+            "Information": "false"
+        }
+    ]
+```
+=> Man sieht wieder, dass values nicht unter find zu finden sind, d.h. man kann die Merkmalsausprägungen nicht darüber finden, aber er listet interessanterweise alle Treffer auf, die das Merkmal bzw. den Code enthalten, das ist hilfreich!
+
 
