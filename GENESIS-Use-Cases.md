@@ -339,4 +339,11 @@ Habe eben nochmal mit /find als term=TODESURS01 direkt die Variable ausprobiert 
 ```
 => Man sieht wieder, dass values nicht unter find zu finden sind, d.h. man kann die Merkmalsausprägungen nicht darüber finden, aber er listet interessanterweise alle Treffer auf, die das Merkmal bzw. den Code enthalten, das ist hilfreich!
 
+**Update2**:
+
+Mein Use Case lässt sich doch direkt lösen, danke an Frederik: 
+- ``catalogue/variables2statistic`` -> gibt alle Variablen zu einer Statistik
+- ``catalogue/values2variable`` -> gibt alle Variablen zu einer Statistik
+
+Diese sollten wir also gut implementieren!
 
