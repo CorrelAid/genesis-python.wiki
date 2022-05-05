@@ -97,16 +97,16 @@ Suchfunktion: Immer "*Öl*" nutzen
     }
    ```
    => Sagt uns, dass es in der Statistik wohl 6 Variablen gibt, und 2 Cubes die Daten enthalten, aber nicht, welche Cubes und welche Variablen! Immerhin aber informiert frequency darüber, dass die Statistik jährlich erhoben wird und wann sie zuletzt aktualisiert wurde.
-2. Nutze /metadata/cube um Cubes zu finden -> nicht möglich, da der Endpunkt immer nur einen Treffer zurückgibt, hier kann man nicht nach mehreren gleichzeitig suchen
 
 neu:
 
-- nutze `catalogue/cubes2statistic` um an eine Liste von cubes zu kommen.
-- will man jetzt die Variablen verstehen, die in der Statistik vorkommen, dann 
+2. nutze `catalogue/cubes2statistic` um an eine Liste von cubes zu kommen.
+3. will man jetzt die Variablen verstehen, die in der Statistik vorkommen, dann 
   - ``catalogue/variables2statistic`` -> gibt alle Variablen zu einer Statistik
   - ``catalogue/values2variable`` -> gibt alle Variablen zu einer Statistik
 
 veraltet:
+2. Nutze /metadata/cube um Cubes zu finden -> nicht möglich, da der Endpunkt immer nur einen Treffer zurückgibt, hier kann man nicht nach mehreren gleichzeitig suchen
 2. Nutze find/, um die Cubes zu finden:
    1. Vorgehen mit term=Todesursache und category=cubes nicht zielführend, zu viele Treffer
    2. Vorgehen mit term=Todesursachenstatistik und category=cubes ergibt richtige Treffer
