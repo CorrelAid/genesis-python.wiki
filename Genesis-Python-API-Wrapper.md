@@ -16,5 +16,5 @@ stat = Statistic("23211")
 stat.cubes # List of cubes
 stat.info # String mit Beschreibung
 stat.get_cube("23211BJ001") # liefert Instanz der Cube-Klasse, Zugriff auf cube mit name 23211BJ001
-stat.get_variable("TODUR1").values # Liste der Merkmalsausprägungen für diese Variable
+stat.get_variable("TODUR1").values # liefert Instanz der Klasse Variable mit namen "TODUR1", Liste der Merkmalsausprägungen für diese Variable
 ```
