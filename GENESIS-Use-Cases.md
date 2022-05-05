@@ -106,6 +106,7 @@ neu:
   - ``catalogue/values2variable`` -> gibt alle Variablen zu einer Statistik
 
 veraltet:
+
 2. Nutze /metadata/cube um Cubes zu finden -> nicht möglich, da der Endpunkt immer nur einen Treffer zurückgibt, hier kann man nicht nach mehreren gleichzeitig suchen
 2. Nutze find/, um die Cubes zu finden:
    1. Vorgehen mit term=Todesursache und category=cubes nicht zielführend, zu viele Treffer
