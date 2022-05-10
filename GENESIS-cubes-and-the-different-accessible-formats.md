@@ -7,4 +7,5 @@ The example can be found [here](https://www-genesis.destatis.de/genesis/misc/Dat
 - The following rows contain the classifying (abbreviated) variables.
 - The row after `K;DQZ;NAME;ZI-RHF-BSR;ZI-RHF-ACHSE` contains the time-identifying variable.
 - Finally, the last row in the header specifies the value variable.
+
 When loading the metadata, the contents with regard to the codes/abbreviations can be accessed. 
