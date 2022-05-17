@@ -18,7 +18,7 @@ Die Library bietet verschiedene Funktionalitäten um öffentlich zugängliche Da
 Python Wrapper Library für [FRED](https://fred.stlouisfed.org/docs/api/fred/). <br>
 [Link zu Repo](https://github.com/mortada/fredapi) <br>
 <br>
-Auch hier wieder in erster Linie Funktionalitäten um Daten abzurufen. Authentifizierung mit einem Token. "Objekt-Orientierter-Ansatz". Keine Unterschiedlichen Ausgabeformate (also keine Cubes, tables, etc.[wie bei Eurostat]).<br>
+Auch hier wieder in erster Linie Funktionalitäten um Daten abzurufen. Authentifizierung mit einem Token. "Objekt-Orientierter-Ansatz". Keine Unterschiedlichen Ausgabeformate (also keine Cubes, tables, etc.).<br>
 **Funktionalitäten (grober Überblick):**
 * Authentifizierung möglich mit Token (String), Umgebungsvariable oder File
 * Daten werden als DataFrame zurück gegeben
