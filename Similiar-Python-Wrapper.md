@@ -1,4 +1,4 @@
-# Eurostat Python Wrapper
+## Eurostat Python Wrapper
 Python Library von eurostat (Europäische Statistikbehörde). Release 2021. Python >=3.6.<br>
 [Link zu PyPi](https://pypi.org/project/eurostat/) <br>
 [Link zu Repo](https://bitbucket.org/noemicazzaniga/eurostat/src/master/)<br><br>
@@ -13,7 +13,7 @@ Die Library bietet verschiedene Funktionalitäten um öffentlich zugängliche Da
 * Proxy-Funktion: Es ist möglich ein Proxy-Server dazwischen zu schalten
 <br>
 <br>
-# Federal Reserve Economic Data (FRED) Python Wrapper
+## Federal Reserve Economic Data (FRED) Python Wrapper
 Python Wrapper Library für [FRED](https://fred.stlouisfed.org/docs/api/fred/). <br>
 [Link zu Repo](https://github.com/mortada/fredapi) <br>
 <br>
@@ -24,7 +24,7 @@ Auch hier wieder in erster Linie Funktionalitäten um Daten abzurufen. Authentif
 * Über einen Vintage-Timestamp können Zeitreihen von unterschiedlichen historischen Zeitpunkten aus betrachtet werden (eher weniger Relevant für uns)
 * Fulltext-Search nach einzelnen Zeitreihen (Ausgabe auch wieder als DataFrame [sieht so aus als müsste das Suchwort mit der Zeitreihe matchen])
 <br><br>
-# Statistics Sweden Python Wraper
+## Statistics Sweden Python Wraper
 Python Wrapper Library für [Statistic Sweden](https://www.scb.se/en/services/open-data-api/api-for-the-statistical-database/) <br>
 [Link zu Repo](https://github.com/kirajcg/pyscbwrapper)<br>
 [Link zu Beispiel-NB](https://github.com/kirajcg/pyscbwrapper/blob/master/pyscbwrapper_en.ipynb)<br><br>
