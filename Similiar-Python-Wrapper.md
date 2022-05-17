@@ -1,7 +1,7 @@
 # Eurostat Python Wrapper
-Python Library von eurostat (Europäische Statistikbehörde). Release 2021. Python >=3.6.
-[Link zu PyPi](https://pypi.org/project/eurostat/)
-[Link zu Repo](https://bitbucket.org/noemicazzaniga/eurostat/src/master/)
+Python Library von eurostat (Europäische Statistikbehörde). Release 2021. Python >=3.6.<br>
+[Link zu PyPi](https://pypi.org/project/eurostat/) <br>
+[Link zu Repo](https://bitbucket.org/noemicazzaniga/eurostat/src/master/)<br>
 Die Library bietet verschiedene Funktionalitäten um öffentlich zugängliche Daten von eurostat abzurufen. Dabei ist keine Benutzer-Authentifizierung notwendig. Die Daten werden als so genannte "datasets" bereit gestellt (keine cubes, oder andere Unterscheidung -> Ein "Zielformat"). Fast jede Funktion ist als xxx_get_data() [get tuple] und xxx_get_data_df() [get df] implementiert.
 **Funktionalitäten (grober Überblick):**
 * Get Table of Content (Übersicht aller verfügbaren Statistiken)
